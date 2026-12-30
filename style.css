@@ -685,3 +685,21 @@ footer {
     transform: translateY(-3px);
 }
 
+#home, .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+
+body, #about, .about, #skills, .skills, #projects, .projects, #contact, .contact, footer {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+
+.card, .project-card, .skill-card, .box {
+    color: #0f172a;
+}
+
+
