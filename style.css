@@ -708,3 +708,37 @@ h1, h2, h3, h4, p, .section-heading h2 {
 .card, .project-card, .skill-card, .box, .card h3, .card p, .project-card h3, .project-card p, .skill-card h3, .skill-card p {
     color: #1f2937 !important;
 }
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.container, section {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-links a {
+    height: auto !important;
+    min-height: unset !important;
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+    border-radius: 8px !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
