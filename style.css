@@ -780,3 +780,32 @@ html, body {
 #contact textarea, .contact textarea {
     max-height: 110px !important;
 }
+/* Background guutuun akkuma suuraa sanaa Deep Navy Blue akka ta'u */
+body, #home, .hero, #about, .about, #skills, .skills, #projects, .projects, #contact, .contact, footer {
+    background: #060918 !important;
+    background-color: #060918 !important;
+    color: #ffffff !important;
+}
+
+/* Navbar (gubbaa irraa) halluu cuquliisa dukkanaa'aa akka qabaatu */
+header, nav, .navbar {
+    background-color: #0a0f2c !important;
+    border-bottom: 1px solid #1e2952 !important;
+}
+
+/* Kaardiiwwan (Skills, Projects, Contact box) akkuma suuraa sanaa akka bareedan */
+.card, .project-card, .skill-card, .box, .contact-box, #contact form {
+    background-color: #101736 !important;
+    border: 1px solid #1f2b5e !important;
+    color: #ffffff !important;
+    border-radius: 12px !important;
+}
+
+/* Barreeffamoonni hundi ifatti adii fi daalacha ifaa ta'anii akka mul'atan */
+h1, h2, h3, h4, .section-heading h2 {
+    color: #ffffff !important;
+}
+
+p, .card p, .project-card p, .skill-card p {
+    color: #cbd5e1 !important;
+}
