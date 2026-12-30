@@ -685,6 +685,7 @@ footer {
     transform: translateY(-3px);
 }
 
+
 #home, .hero {
     min-height: 100vh;
     display: flex;
@@ -692,14 +693,18 @@ footer {
 }
 
 
-body, #about, .about, #skills, .skills, #projects, .projects, #contact, .contact, footer {
-    background-color: #0f172a;
-    color: #f8fafc;
+body, #home, .hero, #about, .about, #skills, .skills, #projects, .projects, #contact, .contact, footer {
+    background: #6b7280 !important; /* Halluu Gray */
+    background-color: #6b7280 !important;
+    color: #ffffff !important; /* Barreeffamni adii ta'ee akka mul'atu */
 }
 
 
-.card, .project-card, .skill-card, .box {
-    color: #0f172a;
+h1, h2, h3, h4, p, .section-heading h2 {
+    color: #ffffff !important;
 }
 
 
+.card, .project-card, .skill-card, .box, .card h3, .card p, .project-card h3, .project-card p, .skill-card h3, .skill-card p {
+    color: #1f2937 !important;
+}
