@@ -693,20 +693,34 @@ footer {
 }
 
 
+
 body, #home, .hero, #about, .about, #skills, .skills, #projects, .projects, #contact, .contact, footer {
-    background: #6b7280 !important; /* Halluu Gray */
-    background-color: #6b7280 !important;
-    color: #ffffff !important; /* Barreeffamni adii ta'ee akka mul'atu */
-}
-
-
-h1, h2, h3, h4, p, .section-heading h2 {
+    background: #060918 !important;
+    background-color: #060918 !important;
     color: #ffffff !important;
 }
 
+/* Navbar (gubbaa irraa) halluu cuquliisa dukkanaa'aa akka qabaatu */
+header, nav, .navbar {
+    background-color: #0a0f2c !important;
+    border-bottom: 1px solid #1e2952 !important;
+}
 
-.card, .project-card, .skill-card, .box, .card h3, .card p, .project-card h3, .project-card p, .skill-card h3, .skill-card p {
-    color: #1f2937 !important;
+
+.card, .project-card, .skill-card, .box, .contact-box, #contact form {
+    background-color: #101736 !important;
+    border: 1px solid #1f2b5e !important;
+    color: #ffffff !important;
+    border-radius: 12px !important;
+}
+
+
+h1, h2, h3, h4, .section-heading h2 {
+    color: #ffffff !important;
+}
+
+p, .card p, .project-card p, .skill-card p {
+    color: #cbd5e1 !important;
 }
 
 html, body {
