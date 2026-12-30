@@ -742,3 +742,27 @@ html, body {
     align-items: center;
     justify-content: center;
 }
+
+#contact, .contact {
+    padding: 50px 20px !important;
+}
+
+#contact .container, .contact-container, .contact-wrapper, .contact-box, #contact form {
+    max-width: 650px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+}
+
+
+#contact input, #contact textarea, .contact input, .contact textarea {
+    width: 100% !important;
+    padding: 10px 12px !important;
+    font-size: 14px !important;
+    margin-bottom: 12px !important;
+}
+
+#contact textarea, .contact textarea {
+    max-height: 110px !important;
+}
