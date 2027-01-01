@@ -837,3 +837,43 @@ html, body, header, section, footer,
     border: 1px solid rgba(255, 255, 255, 0.3) !important;
     color: #FFFFFF !important;
 }
+/* 1. Saanduqa gurraacha gara mirgaa guutummaatti balleessuuf */
+#contact form,
+.contact form,
+.contact-form,
+form {
+    display: none !important;
+}
+
+/* 2. Saanduqa odeeffannoo kee (Name, Email, Department, Interest) gidduutti wal-qixxeessuuf */
+#contact > div,
+.contact > div,
+.contact-container,
+.contact-content {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-direction: column !important;
+    width: 100% !important;
+}
+
+/* 3. Barreeffamni saanduqa adii keessaa sirriitti akka dubbifamuuf */
+.contact-info,
+.contact-details,
+#contact .card,
+#contact > div > div:first-child {
+    margin: 0 auto !important;
+    max-width: 500px !important;
+    width: 100% !important;
+    background-color: rgba(255, 255, 255, 0.92) !important;
+    color: #1F2937 !important;
+    padding: 2rem !important;
+    border-radius: 12px !important;
+    text-align: left !important;
+}
+
+.contact-info p,
+.contact-details p,
+#contact > div > div:first-child p {
+    color: #1F2937 !important;
+}
